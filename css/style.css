@@ -1,8 +1,8 @@
 :root {
-  --ink: #17233e;
+  --ink: #004cff;
   --muted: #6d7892;
-  --violet: #6555e8;
-  --bg: #f3f5fb;
+  --violet: #beeba4;
+  --bg: #c6fff6;
 }
 * {
   box-sizing: border-box;
@@ -15,7 +15,7 @@ body {
 }
 .site-header {
   padding: 26px 0;
-  background: #202448;
+  background: #ee95c8;
   color: white;
 }
 .site-header__inner {
