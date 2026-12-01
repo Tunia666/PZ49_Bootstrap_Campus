@@ -22,134 +22,93 @@
       <section class="section-card">
         <h2>Информация</h2>
         <!-- TODO 1: data-bs-toggle и data-bs-target для вкладок -->
-        <ul class="nav nav-tabs" id="campusTabs" role="tablist">
-          <li class="nav-item" role="presentation">
-            <button class="nav-link active" id="courses-tab" type="button">
-              Курсы
-            </button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link" id="schedule-tab" type="button">
-              Расписание
-            </button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link" id="contacts-tab" type="button">
-              Контакты
-            </button>
-          </li>
+      <ul class="nav nav-tabs" id="campusTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+           <button class="nav-link active" id="courses-tab" data-bs-toggle="tab" data-bs-target="#courses" type="button">
+        Курсы</button>
+    </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="schedule-tab" data-bs-toggle="tab" data-bs-target="#schedule" type="button">
+      Расписание
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="contacts-tab" data-bs-toggle="tab" data-bs-target="#contacts" type="button">
+      Контакты
+    </button>
+    </li>
         </ul>
-        <!-- TODO 2: первая панель должна быть видна -->
-        <div class="tab-content" id="campusContent">
-          <div
-            class="tab-pane fade"
-            id="courses"
-            role="tabpanel"
-            aria-labelledby="courses-tab"
-            tabindex="0"
-          >
-            <p class="pt-3">
-              HTML, CSS и JavaScript — три направления обучения.
-            </p>
-          </div>
-          <div
-            class="tab-pane fade"
-            id="schedule"
-            role="tabpanel"
-            aria-labelledby="schedule-tab"
-            tabindex="0"
-          >
-            <p class="pt-3">
-              Занятия проходят по будням. Выберите удобную группу.
-            </p>
-          </div>
-          <div
-            class="tab-pane fade"
-            id="contacts"
-            role="tabpanel"
-            aria-labelledby="contacts-tab"
-            tabindex="0"
-          >
-            <p class="pt-3">
-              Свяжитесь с учебным отделом через форму обратной связи.
-            </p>
-          </div>
-        </div>
-      </section>
-      <section class="section-card">
-        <h2>Частые вопросы</h2>
+
+       <!-- TODO 2: первая панель должна быть видна -->
+      <div class="tab-content" id="campusContent">
+      <div class="tab-pane fade show active" id="courses" role="tabpanel" aria-labelledby="courses-tab" tabindex="0"></div>
+
+      
         <!-- TODO 3: атрибуты и классы аккордеона -->
-        <div class="accordion" id="faq">
-          <div class="accordion-item">
-            <h3 class="accordion-header" id="question1">
-              <button class="accordion-button" type="button">
-                Какие навыки нужны для начала?
-              </button>
-            </h3>
-            <div id="answer1" class="accordion-collapse collapse">
-              <div class="accordion-body">
-                Достаточно базовых знаний HTML и умения работать с браузером.
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h3 class="accordion-header" id="question2">
-              <button class="accordion-button collapsed" type="button">
-                Можно ли заниматься самостоятельно?
-              </button>
-            </h3>
-            <div id="answer2" class="accordion-collapse collapse">
-              <div class="accordion-body">
-                Да, практические задания доступны для самостоятельной
-                тренировки.
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h3 class="accordion-header" id="question3">
-              <button class="accordion-button collapsed" type="button">
-                Как проверить результат?
-              </button>
-            </h3>
-            <div id="answer3" class="accordion-collapse collapse">
-              <div class="accordion-body">
-                Откройте DevTools и сравните поведение с условиями задания.
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="section-card">
-        <h2>Запись на обучение</h2>
-        <p>Узнайте, как присоединиться к группе.</p>
+<div class="accordion" id="faq">
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="question1">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#answer1">
+        Какие навыки нужны для начала?
+      </button>
+    </h3>
+    <div id="answer1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+      <div class="accordion-body">
+        Достаточно базовых знаний HTML и умения работать с браузером.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="question2">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer2">
+        Можно ли заниматься самостоятельно?
+      </button>
+    </h3>
+    <div id="answer2" class="accordion-collapse collapse" data-bs-parent="#faq">
+      <div class="accordion-body">
+        Да, практические задания доступны для самостоятельной тренировки.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h3 class="accordion-header" id="question3">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer3">
+        Как проверить результат?
+      </button>
+    </h3>
+    <div id="answer3" class="accordion-collapse collapse" data-bs-parent="#faq">
+      <div class="accordion-body">
+        Откройте DevTools и сравните поведение с условиями задания.
+      </div>
+    </div>
+  </div>
+</div>
+
         <!-- TODO 4: атрибуты открытия модального окна -->
-        <button type="button" class="btn btn-primary">Записаться</button>
-      </section>
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">Записаться</button>
+</section>
       <!-- TODO 5: окно должно открываться и закрываться -->
-      <div
-        class="modal fade"
-        id="signupModal"
-        tabindex="-1"
-        aria-labelledby="signupTitle"
-        aria-hidden="true"
-      >
-        <div class="modal-dialog modal-dialog-centered">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h2 class="modal-title fs-5" id="signupTitle">Как записаться</h2>
-              <button
-                type="button"
-                class="btn-close"
-                aria-label="Закрыть"
-              ></button>
-            </div>
-            <div class="modal-body">
-              Оставьте заявку у преподавателя. Это учебный пример модального
-              окна.
-            </div>
-            <div class="modal-footer">
-              <button type="button" class="btn btn-outline-secondary">
-                Отмена
+      <!-- TODO 5: окно должно открываться и закрываться -->
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="signupTitle">Как записаться</h2>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Закрыть"
+        ></button>
+      </div>
+      <div class="modal-body">
+        Оставьте заявку у преподавателя. Это учебный пример модального окна.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+          Отмена
               </button>
             </div>
           </div>

@@ -1,8 +1,8 @@
 :root {
-  --ink: #17233e;
-  --muted: #6d7892;
-  --violet: #6555e8;
-  --bg: #f3f5fb;
+  --ink: #3e1731;
+  --muted: #926d87;
+  --violet: #ff00d9;
+  --bg: #ffd0f6;
 }
 * {
   box-sizing: border-box;
@@ -15,8 +15,8 @@ body {
 }
 .site-header {
   padding: 26px 0;
-  background: #202448;
-  color: white;
+  background: #b50f97;
+  color: rgb(255, 183, 224);
 }
 .site-header__inner {
   max-width: 1160px;
@@ -45,7 +45,7 @@ body {
   color: var(--muted);
 }
 .card {
-  border: 1px solid #e4e7f1;
+  border: 1px solid #ff77db;
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 14px 35px rgba(18, 26, 54, 0.05);
@@ -63,7 +63,7 @@ body {
   justify-content: center;
   height: 115px;
   font-size: 54px;
-  background: #ebe8ff;
+  background: #ffc7f0;
 }
 .btn {
   border-radius: 10px;
@@ -84,19 +84,19 @@ body {
 .notice {
   margin-top: 22px;
   padding: 16px;
-  background: white;
+  background: rgb(255, 185, 242);
   border-radius: 12px;
 }
 .section-card {
-  background: white;
+  background: rgb(255, 185, 242);
   padding: 26px;
-  border: 1px solid #e5e8f0;
+  border: 1px solid #ffbdf3;
   border-radius: 18px;
   margin: 20px 0;
 }
 .accordion-button:not(.collapsed) {
-  color: #4839bb;
-  background: #f1eeff;
+  color: #ff33b1;
+  background: #ffc8f0;
 }
 @media (max-width: 600px) {
   .site-header__inner {
